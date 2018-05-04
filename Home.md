@@ -9,3 +9,6 @@ ECMAScript 5 배열 메소드의 공통점
 * 인덱스
 * 배열 그 자체
 
+[JavaScript](javascript)
+
+
